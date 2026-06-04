@@ -112,13 +112,13 @@ GEM
       irb (~> 1.10)
       reline (>= 0.3.8)
     drb (2.2.3)
-    elastic-transport (8.5.1)
+    elastic-transport (8.5.2)
       faraday (< 3)
       multi_json
-    elasticsearch (9.4.0)
+    elasticsearch (9.4.1)
       elastic-transport (~> 8.3)
-      elasticsearch-api (= 9.4.0)
-    elasticsearch-api (9.4.0)
+      elasticsearch-api (= 9.4.1)
+    elasticsearch-api (9.4.1)
       base64
       multi_json
     erb (6.0.4)
@@ -132,7 +132,7 @@ GEM
       faraday-net_http (>= 2.0, < 3.5)
       json
       logger
-    faraday-net_http (3.4.3)
+    faraday-net_http (3.4.4)
       net-http (~> 0.5)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
@@ -173,7 +173,7 @@ GEM
     jbuilder (2.15.0)
       actionview (>= 7.0.0)
       activesupport (>= 7.0.0)
-    json (2.19.5)
+    json (2.19.8)
     jwt (3.2.0)
       base64
     kaminari (1.2.2)
